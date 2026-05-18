@@ -55,3 +55,8 @@
 0055-auth-cephx-track-pending-key-use-per-accepted-sessio.patch
 0056-auth-cephx-allow-manual-pending-key-promotion-for-cl.patch
 0057-mon-record-which-key-authenticated-a-session.patch
+0058-FROMEXT-Add-support-for-LoongArch.patch
+0059-FROMEXT-Rename-mips1-to-mips.patch
+0060-FROMEXT-Add-support-for-LoongArch.patch
+0061-FROMEXT-support-loongarch64-for-rocksdb-10036.patch
+0062-BACKPORT-FROMEXT-Support-LoongArch64.patch
